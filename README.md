@@ -11,6 +11,12 @@ Zero-dependency ES module utility engines extracted from Ripitoo.com, tested wit
 - **Analyzer, Generator & Locale** — Shannon entropy, WCAG contrast ratios, secure password/UUID generation, Indian & Western number-to-words
 - **Schema.org & SEO Helpers** — structured JSON-LD generators for web tools and breadcrumbs
 
+### [ripitoo-color-studio](https://github.com/harishraokathala/ripitoo-color-studio) `MIT`
+Zero-dependency color, palette, gradient, accessibility, and design-token engine extracted from Ripitoo.com (`node:test`):
+- **12-Format Color Engine** — HEX, RGB, HSL, HSV, LAB/LCH, OKLab, OKLCH, and CMYK conversions
+- **WCAG 2.1 Accessibility** — contrast ratio checks, accessible foreground fixes, and color blindness simulation
+- **Palettes, Gradients & Mockups** — harmony generators, mesh gradients, RGBA extraction, ASE/GPL exports, design tokens, and 40+ dynamic UI mockup templates
+
 ### [Ripitoo.com](https://ripitoo.com)
 A privacy-first web utilities platform featuring client-side processing via Web APIs and WebAssembly, offline PWA support, and zero permanent document retention.
 
